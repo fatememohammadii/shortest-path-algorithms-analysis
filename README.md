@@ -1,4 +1,4 @@
-# Single-Source Shortest Path (SSSP) Algorithms — Theoretical & Experimental Analysis
+# Single Source Shortest Path (SSSP) Algorithms Theoretical & Experimental Analysis
 
 A comparative study and from-scratch Python 3 implementation of three classical Single-Source Shortest Path (SSSP) algorithms on weighted directed graphs:
 
